@@ -5,7 +5,6 @@
 	"minAppVersion": "0.15.0",
 	"description": "Automatically closes dollar signs of LaTeX math expressions.",
 	"author": "joeliscoding",
-	"authorUrl": "https://joeliscod.ing",
-	"fundingUrl": "",
+	"authorUrl": "https://github.com/joeliscoding",
 	"isDesktopOnly": false
 }
