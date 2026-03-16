@@ -1,0 +1,11 @@
+{
+	"id": "latex-close-dollar",
+	"name": "Latex Close Dollar",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "Automatically closes dollar signs of LaTeX math expressions.",
+	"author": "joeliscoding",
+	"authorUrl": "https://joeliscod.ing",
+	"fundingUrl": "",
+	"isDesktopOnly": false
+}
